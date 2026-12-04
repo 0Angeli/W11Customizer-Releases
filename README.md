@@ -2,7 +2,9 @@
 
 Personalize a barra de tarefas e o menu Iniciar do Windows 11 com estilos ajustáveis, dock, clima e wallpapers animados.
 
-[Baixar instalador ou ZIP portátil da preview.14](https://github.com/0Angeli/W11Customizer-Releases/releases/tag/v0.1.0-preview.14)
+[![Última versão](https://img.shields.io/github/v/release/0Angeli/W11Customizer-Releases?include_prereleases&label=%C3%BAltima%20vers%C3%A3o&style=for-the-badge)](https://github.com/0Angeli/W11Customizer-Releases/releases)
+
+**[Baixar a última versão](https://github.com/0Angeli/W11Customizer-Releases/releases)**: a versão mais recente é sempre a primeira da lista. Em **Assets**, baixe o instalador (`-setup-win-x64.exe`) ou o ZIP portátil (`-win-x64.zip`).
 
 Este repositório público contém somente downloads e documentação. O código-fonte permanece privado.
 
