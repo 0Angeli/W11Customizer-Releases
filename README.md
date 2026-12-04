@@ -8,11 +8,11 @@ Personalize a barra de tarefas e o menu Iniciar do Windows 11 com estilos ajust�
 
 Este repositório público contém somente downloads e documentação. O código-fonte permanece privado.
 
-> Esta prévia ainda não tem assinatura digital. O código-fonte, executável, instalador e ZIP foram verificados localmente pelo Microsoft Defender, com inteligência `1.461.231.0`, sem detecções nessa varredura. Isso não confirma falso positivo dos alertas anteriores e não garante ausência de bloqueios em outros PCs. Não desative a proteção para executar o programa.
+> Esta prévia ainda não tem assinatura digital. O instalador e o ZIP foram verificados localmente pelo Kaspersky 21.27, sem detecções nessa varredura. Isso não garante ausência de bloqueios em outros PCs. Não desative a proteção para executar o programa.
 
 ## Instalar (recomendado)
 
-1. Em **Assets**, baixe **W11Customizer-0.1.0-preview.14-setup-win-x64.exe**.
+1. Em **Assets**, baixe **W11Customizer-0.1.0-preview.15-setup-win-x64.exe**.
 2. Abra o instalador, escolha a pasta e clique em **Instalar**. Não exige administrador. O atalho na área de trabalho é opcional.
 3. Abra **W11Customizer** pelo atalho no menu Iniciar.
 4. O tema inicial é XP escuro, com dock e oceano no Iniciar. Clique com o botão direito na barra para personalizar. Preferências existentes são preservadas.
@@ -22,7 +22,7 @@ Para atualizar, saia pelo menu da barra e execute o novo instalador na mesma pas
 
 ## Usar sem instalar (portátil)
 
-1. Em **Assets**, baixe **W11Customizer-0.1.0-preview.14-win-x64.zip**. Ignore os links **Source code**: eles contêm apenas a documentação deste repositório.
+1. Em **Assets**, baixe **W11Customizer-0.1.0-preview.15-win-x64.zip**. Ignore os links **Source code**: eles contêm apenas a documentação deste repositório.
 2. Clique com o botão direito no ZIP → **Extrair Tudo** para uma pasta permanente, por exemplo `%LocalAppData%\Programs\W11Customizer-Portable`.
 3. Abra **W11Customizer.exe**, mantendo **W11Customizer.exe.config** na mesma pasta. Não execute de dentro do ZIP.
 
@@ -30,13 +30,26 @@ Para atualizar o portátil, saia pelo menu e substitua os arquivos. Para remover
 
 ## Requisitos e recuperação
 
-Windows 11 x64 com Explorer e .NET Framework 4.8, já incluído no Windows 11. Internet é usada pelo clima. Não precisa de Visual Studio, Git ou Python.
+Windows 11 x64 com Explorer e .NET Framework 4.8, já incluído no Windows 11. Internet é usada pelo clima (wttr.in, com o Open-Meteo como reserva). Não precisa de Visual Studio, Git ou Python.
 
 O aplicativo e o instalador ainda não têm assinatura digital; não é necessário desativar as proteções do Windows. Cada download tem um arquivo `.sha256` para verificar sua integridade.
 
 Se a barra original não voltar após um travamento, finalize W11Customizer no Gerenciador de Tarefas e execute **Restaurar-taskbar.cmd** na pasta do programa.
 
 ## Novidades
+
+- **Clima com céu realista:** à noite, lua com textura e uma nuvem fofa iluminada por ela; de dia, só o sol e a nuvem sobre a barra. Chuva e neve caem da nuvem, a trovoada mostra um raio parado e a quantidade de nuvem segue a cobertura real. Para voltar ao widget anterior, clique com o botão direito na barra e desmarque **Céu realista no clima**.
+- **Janela do clima com painel ao lado:** aviso de chuva, próximas horas e próximos dias, na mesma altura do cartão e com um único botão **Atualizar**.
+- **Clima continua funcionando se o wttr.in sair do ar:** a barra consulta o Open-Meteo como reserva. O lugar vem da cidade escolhida, da localização do Windows, do último lugar consultado ou, por último, do lugar aproximado pelo IP (ipwho.is).
+- **Ícones próprios de rede e volume:** cinco estilos (Vidro, Contorno, Cápsula, Neon e Luna novo), além dos do Windows 11 e do XP clássico. Clique com o botão direito na rede ou no volume → **Estilo dos ícones**.
+- **Selos de notificação mais confiáveis:** chegam também para programas abertos durante a inicialização do Windows e voltam depois de reiniciar a barra.
+- **Brilho de vidro nos ícones** no lugar da névoa mística, branco por padrão, com opção de usar a cor de cada ícone.
+- **Estilo XP:** transparência coerente na bandeja, no botão de mostrar a área de trabalho e atrás da seta; controle próprio para a transparência dos botões dos programas; tema **XP Luna** mais fiel ao original.
+- **Menu da barra:** opção para mostrar ou ocultar o widget do clima. A prévia ao passar o mouse nos programas abre no mesmo tempo do Windows 11, e o botão Iniciar não mostra mais a dica "Iniciar".
+- **Bandeja:** sem vão entre a seta e a rede, sem risco vertical atrás da seta e data sem dígitos cortados.
+- Transições e resposta do modo dock mais estáveis.
+
+### Na preview.14
 
 - Bibliotecas nativas são carregadas somente do System32 e ferramentas do Windows usam caminhos absolutos.
 - Executável com identificação de produto, publicador, versão e nome interno corretos; compiladores verificados pela assinatura de seus fornecedores.
